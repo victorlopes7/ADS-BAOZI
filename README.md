@@ -1,9 +1,6 @@
 # Baozi Store - API REST
 
-Aluno: Victor Henrique - RU 5247518
-Disciplina: Desenvolvimento Web Back-End
-
-Tecnologias: Java 17, Spring Boot 3, Spring Data JPA, H2 (pode usar MySQL), Postman.
+Tecnologias: Java 17, Spring Boot 3, Spring Data JPA, H2 Postman.
 
 ## Como rodar
 1. Instale o JDK 17+ e abra a pasta no IntelliJ ou VS Code.
